@@ -1,6 +1,6 @@
 ### Cheikh Fall
 
-Full stack data scientist and machine learning engineer at **Alan** in Dakar, Senegal.
+Full stack data scientist and machine learning engineer in Dakar, Senegal.
 
 I work across the data stack: ingestion pipelines with Airflow, dbt and Snowflake, machine learning models in production, and the analyses teams use to make decisions. I come from applied mathematics (MSc in Data Science, AIMS Senegal) and I research machine translation for low-resource African languages.
 
